@@ -1,0 +1,37 @@
+{
+    "Units": {
+
+        "Broodlord": {
+            "Weapons_Ranged": [],
+            "Weapons_Melee" : ["Broodlord Claws and Talons"],
+            "Toughness": 5,
+            "HP" : 6,
+            "Save" : 4,
+            "Invulnerable save" : 4,
+            "Limit" : "Character",
+            "Cost" : 80,
+            "Role" : ["HQ", "Fast"],
+            "Keywords": ["Synapse", "Psyker", "Infantry", "Moderate"],
+            "Leader": ["Genestealers"]
+        },
+
+        "_comment": "Other units can be added here following the same structure"
+        
+
+    },
+
+    "Weapons" : {
+
+        "Broodlord Claws and Talons": {
+            "Attacks" : 5,
+            "Hit" : 2,
+            "Stregnth" : 6,
+            "AP" : 2,
+            "Damage" : 2
+        },
+
+        "_comment": "Other weapons can be added here following the same structure"
+
+
+    }
+}
